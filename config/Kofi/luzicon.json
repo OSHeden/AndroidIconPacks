@@ -1,8 +1,8 @@
 {
-  "latestVersion": "241.0",
-  "latestVersionCode": 241,
+  "latestVersion": "243.0",
+  "latestVersionCode": 243,
   "disableRequest": {
-    "below": 240
+    "below": 242
   },
   "url": "https://t.me/osheden_kofi",
   "releaseNotes": [
