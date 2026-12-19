@@ -2,8 +2,13 @@
   "wallpapersIcon": "https://play-lh.googleusercontent.com/IuJx9fd3tsTp7apsf8FFkPMGwRKwXN_XXXywKnizNO71RO-tepJejb1GquRCtdK7PLORH8gD11OR-dW6gvSSHQ=w192-h192",
   "announcement": {
     "id": "2027-01-nouveau-pack",
-    "stores": ["play"],
-    "packs": ["Ciclo", "Ecliptic"],
+    "stores": [
+      "play"
+    ],
+    "packs": [
+      "Ciclo",
+      "Ecliptic"
+    ],
     "until": "2027-01-31",
     "title": {
       "en": "A new pack is out!",
@@ -15,7 +20,291 @@
       "fr": "Découvrez Supernova, avec plus de 10 000 icônes.",
       "de": "Entdecke Supernova mit über 10.000 Icons."
     },
-    "button": { "en": "See it", "fr": "Voir", "de": "Ansehen" },
+    "button": {
+      "en": "See it",
+      "fr": "Voir",
+      "de": "Ansehen"
+    },
     "url": "https://play.google.com/store/apps/details?id=com.osheden.supernova"
-  }
+  },
+  "packs": [
+    {
+      "name": "Alta",
+      "id": "com.osheden.alta",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Alta.webp"
+    },
+    {
+      "name": "Azulox",
+      "id": "com.osheden.azulox",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Azulox.webp"
+    },
+    {
+      "name": "Ciclo",
+      "id": "com.osheden.ciclo",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Ciclo.webp"
+    },
+    {
+      "name": "Dark Army Diamond",
+      "id": "com.osheden.darkarmydiamond",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyDiamond.webp"
+    },
+    {
+      "name": "Dark Army Emerald",
+      "id": "com.osheden.darkarmyemerald",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyEmerald.webp"
+    },
+    {
+      "name": "Dark Army Omni",
+      "id": "com.osheden.darkarmyomni",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyOmni.webp"
+    },
+    {
+      "name": "Dark Army Ruby",
+      "id": "com.osheden.darkarmyruby",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyRuby.webp"
+    },
+    {
+      "name": "Dark Army Sapphire",
+      "id": "com.osheden.darkarmysapphire",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmySapphire.webp"
+    },
+    {
+      "name": "Distraction Free",
+      "id": "com.osheden.distraction.free.icon.pack",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DistractionFree.webp"
+    },
+    {
+      "name": "Ecliptic",
+      "id": "com.osheden.ecliptic",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Ecliptic.webp",
+      "new": true
+    },
+    {
+      "name": "Friendly",
+      "id": "com.osheden.friendly",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Friendly.webp"
+    },
+    {
+      "name": "GIN",
+      "id": "com.osheden.gin",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/GIN.webp"
+    },
+    {
+      "name": "GoldOx",
+      "id": "com.osheden.goldox",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/GoldOx.webp"
+    },
+    {
+      "name": "Goody",
+      "id": "com.osheden.goody",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Goody.webp"
+    },
+    {
+      "name": "Nube Reloaded",
+      "id": "com.osheden.nube.reloaded",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/NubeReloaded.webp"
+    },
+    {
+      "name": "Oscuro",
+      "id": "com.osheden.oscuro",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Oscuro.webp"
+    },
+    {
+      "name": "Raya Black",
+      "id": "com.osheden.raya.black",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/RayaBlack.webp"
+    },
+    {
+      "name": "Raya Reloaded",
+      "id": "com.osheden.raya.reloaded",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/RayaReloaded.webp"
+    },
+    {
+      "name": "Shapy",
+      "id": "com.osheden.shapy",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Shapy.webp"
+    },
+    {
+      "name": "Sinfonia",
+      "id": "com.osheden.sinfonia",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Sinfonia.webp"
+    },
+    {
+      "name": "Stony",
+      "id": "com.osheden.stony",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Stony.webp"
+    },
+    {
+      "name": "Supernova",
+      "id": "com.osheden.supernova",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Supernova.webp"
+    },
+    {
+      "name": "Whirl",
+      "id": "com.osheden.whirl",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Whirl.webp"
+    },
+    {
+      "name": "WhitArt",
+      "id": "com.osheden.whitart",
+      "store": "play",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/WhitArt.webp"
+    },
+    {
+      "name": "Altess",
+      "id": "com.osheden.altess",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Altess.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Black Army Diamond",
+      "id": "com.osheden.blackarmy.diamond",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/BlackArmyDiamond.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Black Army Emerald",
+      "id": "com.osheden.blackarmy.emerald",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/BlackArmyEmerald.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Black Army Omni",
+      "id": "com.osheden.blackarmy.omni",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/BlackArmyOmni.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Black Army Ruby",
+      "id": "com.osheden.blackarmy.ruby",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/BlackArmyRuby.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Black Army Sapphire",
+      "id": "com.osheden.blackarmy.sapphire",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/BlackArmySapphire.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Caya",
+      "id": "com.osheden.caya",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Caya.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Darky",
+      "id": "com.osheden.darky",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Darky.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Darly",
+      "id": "com.osheden.darly",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Darly.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Ecliptic Blue",
+      "id": "com.osheden.eclipticblue",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/EclipticBlue.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Ecliptic Brown",
+      "id": "com.osheden.eclipticbrown",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/EclipticBrown.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Ecliptic Pink",
+      "id": "com.osheden.eclipticpink",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/EclipticPink.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Ecliptic Red",
+      "id": "com.osheden.eclipticred",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/EclipticRed.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Ecliptic White",
+      "id": "com.osheden.eclipticwhite",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/EclipticWhite.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Focus",
+      "id": "com.osheden.focus",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Focus.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Lox",
+      "id": "com.osheden.lox",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Lox.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Luzicon",
+      "id": "com.osheden.luzicon",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Luzicon.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Whirl Black",
+      "id": "com.osheden.whirl.black",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/WhirlBlack.webp",
+      "url": "https://ko-fi.com/osheden"
+    },
+    {
+      "name": "Whity",
+      "id": "com.osheden.whity",
+      "store": "kofi",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Whity.webp",
+      "url": "https://ko-fi.com/osheden"
+    }
+  ]
 }
