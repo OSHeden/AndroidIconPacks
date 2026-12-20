@@ -1,6 +1,6 @@
 {
-  "latestVersion": "250.0",
-  "latestVersionCode": 250,
+  "latestVersion": "255.0",
+  "latestVersionCode": 255,
   "disableRequest": {
     "below": 249
   },
