@@ -1,7 +1,7 @@
 {
   "wallpapersIcon": "https://play-lh.googleusercontent.com/IuJx9fd3tsTp7apsf8FFkPMGwRKwXN_XXXywKnizNO71RO-tepJejb1GquRCtdK7PLORH8gD11OR-dW6gvSSHQ=w192-h192",
   "announcement": {
-    "id": "2027-01-nouveau-pack",
+    "id": "2027-01-welcome-new-dashboard",
     "stores": [
       "play"
     ],
@@ -9,23 +9,23 @@
       "Ciclo",
       "Ecliptic"
     ],
-    "until": "2027-01-31",
+    "until": "2027-02-31",
     "title": {
-      "en": "A new pack is out!",
-      "fr": "Un nouveau pack est sorti !",
-      "de": "Ein neues Paket ist da!"
+      "en": "Welcome to the new dashboard!",
+      "fr": "Bienvenue sur le nouveau tableau de bord !",
+      "de": "Willkommen auf dem neuen Dashboard!"
     },
     "text": {
-      "en": "Discover Supernova, with more than 10,000 icons.",
-      "fr": "Découvrez Supernova, avec plus de 10 000 icônes.",
-      "de": "Entdecke Supernova mit über 10.000 Icons."
+      "en": "A modern look, new features, and a whole new experience. Please feel free to share your feedback with me!",
+      "fr": "Un look moderne, de nouvelles fonctionnalités, une toute nouvelle expérience. N'hésitez pas à me partager vos retours !",
+      "de": "Ein modernes Design, neue Funktionen, ein völlig neues Erlebnis. Zögert nicht, mir euer Feedback mitzuteilen!"
     },
     "button": {
       "en": "See it",
       "fr": "Voir",
       "de": "Ansehen"
     },
-    "url": "https://play.google.com/store/apps/details?id=com.osheden.supernova"
+    "url": ""
   },
   "packs": [
     {
