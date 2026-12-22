@@ -3,7 +3,8 @@
   "announcement": {
     "id": "2027-01-welcome-new-dashboard",
     "stores": [
-      "play"
+      "play",
+      "kofi"
     ],
     "packs": [
       "Ciclo",
