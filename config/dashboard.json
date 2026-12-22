@@ -2,12 +2,8 @@
   "wallpapersIcon": "https://play-lh.googleusercontent.com/IuJx9fd3tsTp7apsf8FFkPMGwRKwXN_XXXywKnizNO71RO-tepJejb1GquRCtdK7PLORH8gD11OR-dW6gvSSHQ=w192-h192",
   "announcement": {
     "id": "2027-01-welcome-new-dashboard",
-    "stores": [
-      "play",
-      "kofi"
-    ],
-    "packs": [
-    ],
+    "stores": [],
+    "packs": [],
     "until": "2027-02-28",
     "title": {
       "en": "Welcome to the new dashboard!",
