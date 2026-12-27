@@ -1,11 +1,12 @@
 {
-  "latestVersion": "243.0",
-  "latestVersionCode": 243,
+  "latestVersion": "244.0",
+  "latestVersionCode": 244,
   "disableRequest": {
-    "below": 242
+    "below": 243
   },
   "url": "https://t.me/osheden_kofi",
   "releaseNotes": [
+    "A brand-new dashboard is here: modern look, new features, same icons!",
     "Check the password you received during your subscription on Ko-fi to download the latest version. Contact me if you forgot it :-)"
   ]
 }
