@@ -1,25 +1,25 @@
 {
   "wallpapersIcon": "https://play-lh.googleusercontent.com/IuJx9fd3tsTp7apsf8FFkPMGwRKwXN_XXXywKnizNO71RO-tepJejb1GquRCtdK7PLORH8gD11OR-dW6gvSSHQ=w192-h192",
   "announcement": {
-    "id": "2027-01-welcome-new-dashboard",
-    "stores": ["play", "kofi"],
+    "id": "2026-12-telegram-community",
+    "stores": ["kofi"],
     "until": "2027-02-28",
     "title": {
-      "en": "Welcome to the new dashboard!",
-      "fr": "Bienvenue sur le nouveau tableau de bord !",
-      "de": "Willkommen auf dem neuen Dashboard!"
+      "en": "Join the OSheden Community!",
+      "fr": "Rejoignez la communauté OSheden !",
+      "de": "Komm in die OSheden Community!"
     },
     "text": {
-      "en": "A modern look, new features, and a whole new experience. Please feel free to share your feedback with me!",
-      "fr": "Un look moderne, de nouvelles fonctionnalités, une toute nouvelle expérience. N'hésitez pas à me partager vos retours !",
-      "de": "Ein modernes Design, neue Funktionen, ein völlig neues Erlebnis. Zögert nicht, mir euer Feedback mitzuteilen!"
+      "en": "My Telegram group is open: get help, share your ideas and tell me what you think of the new dashboard.",
+      "fr": "Mon groupe Telegram est ouvert : demandez de l'aide, partagez vos idées et dites-moi ce que vous pensez du nouveau tableau de bord.",
+      "de": "Meine Telegram-Gruppe ist offen: Hol dir Hilfe, teile deine Ideen und sag mir, wie dir das neue Dashboard gefällt."
     },
     "button": {
-      "en": "See it",
-      "fr": "Voir",
-      "de": "Ansehen"
+      "en": "Join",
+      "fr": "Rejoindre",
+      "de": "Beitreten"
     },
-    "url": ""
+    "url": "https://t.me/osheden_community"
   },
   "packs": [
     {
