@@ -1,23 +1,26 @@
 {
   "wallpapersIcon": "https://play-lh.googleusercontent.com/IuJx9fd3tsTp7apsf8FFkPMGwRKwXN_XXXywKnizNO71RO-tepJejb1GquRCtdK7PLORH8gD11OR-dW6gvSSHQ=w192-h192",
   "announcement": {
-    "id": "2026-12-telegram-community",
-    "stores": ["kofi"],
-    "until": "2027-02-28",
+    "id": "2027-01-dashboard-telegram",
+    "stores": [
+      "play",
+      "kofi"
+    ],
+    "until": "2027-01-20",
     "title": {
-      "en": "Join the OSheden Community!",
-      "fr": "Rejoignez la communauté OSheden !",
-      "de": "Komm in die OSheden Community!"
+      "en": "Welcome to the new dashboard!",
+      "fr": "Bienvenue sur le nouveau tableau de bord !",
+      "de": "Willkommen auf dem neuen Dashboard!"
     },
     "text": {
-      "en": "My Telegram group is open: get help, share your ideas and tell me what you think of the new dashboard.",
-      "fr": "Mon groupe Telegram est ouvert : demandez de l'aide, partagez vos idées et dites-moi ce que vous pensez du nouveau tableau de bord.",
-      "de": "Meine Telegram-Gruppe ist offen: Hol dir Hilfe, teile deine Ideen und sag mir, wie dir das neue Dashboard gefällt."
+      "en": "A modern look, new features, and a whole new experience. My Telegram group is open too: get help, share your ideas and tell me what you think of the new dashboard!",
+      "fr": "Un look moderne, de nouvelles fonctionnalités, une toute nouvelle expérience. Mon groupe Telegram est aussi ouvert : demandez de l'aide, partagez vos idées et dites-moi ce que vous pensez du nouveau tableau de bord !",
+      "de": "Ein modernes Design, neue Funktionen, ein völlig neues Erlebnis. Auch meine Telegram-Gruppe ist offen: Hol dir Hilfe, teile deine Ideen und sag mir, wie dir das neue Dashboard gefällt!"
     },
     "button": {
-      "en": "Join",
-      "fr": "Rejoindre",
-      "de": "Beitreten"
+      "en": "Join the group",
+      "fr": "Rejoindre le groupe",
+      "de": "Gruppe beitreten"
     },
     "url": "https://t.me/osheden_community"
   },
@@ -26,146 +29,146 @@
       "name": "Alta",
       "id": "com.osheden.alta",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Alta.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Alta.webp?v=2"
     },
     {
       "name": "Azulox",
       "id": "com.osheden.azulox",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Azulox.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Azulox.webp?v=2"
     },
     {
       "name": "Ciclo",
       "id": "com.osheden.ciclo",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Ciclo.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Ciclo.webp?v=2"
     },
     {
       "name": "Dark Army Diamond",
       "id": "com.osheden.darkarmydiamond",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyDiamond.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyDiamond.webp?v=2"
     },
     {
       "name": "Dark Army Emerald",
       "id": "com.osheden.darkarmyemerald",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyEmerald.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyEmerald.webp?v=2"
     },
     {
       "name": "Dark Army Omni",
       "id": "com.osheden.darkarmyomni",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyOmni.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyOmni.webp?v=2"
     },
     {
       "name": "Dark Army Ruby",
       "id": "com.osheden.darkarmyruby",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyRuby.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmyRuby.webp?v=2"
     },
     {
       "name": "Dark Army Sapphire",
       "id": "com.osheden.darkarmysapphire",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmySapphire.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DarkArmySapphire.webp?v=2"
     },
     {
       "name": "Distraction Free",
       "id": "com.osheden.distraction.free.icon.pack",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DistractionFree.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/DistractionFree.webp?v=2"
     },
     {
       "name": "Ecliptic",
       "id": "com.osheden.ecliptic",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Ecliptic.webp",
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Ecliptic.webp?v=2",
       "new": true
     },
     {
       "name": "Friendly",
       "id": "com.osheden.friendly",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Friendly.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Friendly.webp?v=2"
     },
     {
       "name": "GIN",
       "id": "com.osheden.gin",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/GIN.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/GIN.webp?v=2"
     },
     {
       "name": "GoldOx",
       "id": "com.osheden.goldox",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/GoldOx.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/GoldOx.webp?v=2"
     },
     {
       "name": "Goody",
       "id": "com.osheden.goody",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Goody.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Goody.webp?v=2"
     },
     {
       "name": "Nube Reloaded",
       "id": "com.osheden.nube.reloaded",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/NubeReloaded.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/NubeReloaded.webp?v=2"
     },
     {
       "name": "Oscuro",
       "id": "com.osheden.oscuro",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Oscuro.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Oscuro.webp?v=2"
     },
     {
       "name": "Raya Black",
       "id": "com.osheden.raya.black",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/RayaBlack.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/RayaBlack.webp?v=2"
     },
     {
       "name": "Raya Reloaded",
       "id": "com.osheden.raya.reloaded",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/RayaReloaded.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/RayaReloaded.webp?v=2"
     },
     {
       "name": "Shapy",
       "id": "com.osheden.shapy",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Shapy.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Shapy.webp?v=2"
     },
     {
       "name": "Sinfonia",
       "id": "com.osheden.sinfonia",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Sinfonia.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Sinfonia.webp?v=2"
     },
     {
       "name": "Stony",
       "id": "com.osheden.stony",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Stony.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Stony.webp?v=2"
     },
     {
       "name": "Supernova",
       "id": "com.osheden.supernova",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Supernova.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Supernova.webp?v=2"
     },
     {
       "name": "Whirl",
       "id": "com.osheden.whirl",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Whirl.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/Whirl.webp?v=2"
     },
     {
       "name": "WhitArt",
       "id": "com.osheden.whitart",
       "store": "play",
-      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/WhitArt.webp"
+      "icon": "https://raw.githubusercontent.com/OSHeden/AndroidIconPacks/main/icons/WhitArt.webp?v=2"
     },
     {
       "name": "Altess",
