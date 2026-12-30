@@ -1,11 +1,12 @@
 {
-  "latestVersion": "256.0",
-  "latestVersionCode": 256,
+  "latestVersion": "258.0",
+  "latestVersionCode": 258,
   "disableRequest": {
-    "below": 255
+    "below": 256
   },
   "url": "https://play.google.com/store/apps/details?id=com.osheden.distraction.free.icon.pack",
   "releaseNotes": [
+    "A brand-new dashboard is here: modern look, new features, same icons!",
     "Your requests may already be included in the latest version!"
   ]
 }

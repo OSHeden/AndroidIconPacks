@@ -1,11 +1,12 @@
 {
-  "latestVersion": "248.0",
-  "latestVersionCode": 248,
+  "latestVersion": "249.0",
+  "latestVersionCode": 249,
   "disableRequest": {
-    "below": 247
+    "below": 248
   },
   "url": "https://play.google.com/store/apps/details?id=com.osheden.whitart",
   "releaseNotes": [
+    "A brand-new dashboard is here: modern look, new features, same icons!",
     "Your requests may already be included in the latest version!"
   ]
 }

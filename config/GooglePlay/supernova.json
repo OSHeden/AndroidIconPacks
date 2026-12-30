@@ -1,11 +1,12 @@
 {
-  "latestVersion": "244.0",
-  "latestVersionCode": 244,
+  "latestVersion": "245.0",
+  "latestVersionCode": 245,
   "disableRequest": {
-    "below": 243
+    "below": 244
   },
   "url": "https://play.google.com/store/apps/details?id=com.osheden.supernova",
   "releaseNotes": [
+    "A brand-new dashboard is here: modern look, new features, same icons!",
     "Your requests may already be included in the latest version!"
   ]
 }

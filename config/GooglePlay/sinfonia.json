@@ -1,11 +1,12 @@
 {
-  "latestVersion": "241.0",
-  "latestVersionCode": 241,
+  "latestVersion": "242.0",
+  "latestVersionCode": 242,
   "disableRequest": {
-    "below": 240
+    "below": 241
   },
   "url": "https://play.google.com/store/apps/details?id=com.osheden.sinfonia",
   "releaseNotes": [
+    "A brand-new dashboard is here: modern look, new features, same icons!",
     "Your requests may already be included in the latest version!"
   ]
 }

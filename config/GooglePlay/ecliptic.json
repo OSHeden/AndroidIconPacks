@@ -1,11 +1,12 @@
 {
-  "latestVersion": "230.0",
-  "latestVersionCode": 230,
+  "latestVersion": "231.0",
+  "latestVersionCode": 231,
   "disableRequest": {
-    "below": 229
+    "below": 230
   },
   "url": "https://play.google.com/store/apps/details?id=com.osheden.ecliptic",
   "releaseNotes": [
+    "A brand-new dashboard is here: modern look, new features, same icons!",
     "Your requests may already be included in the latest version!"
   ]
 }
